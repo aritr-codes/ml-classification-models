@@ -1,0 +1,33 @@
+# Model artifacts (too large for git — download from Colab or train)
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.zip
+*.npy
+tf_genmodel/
+
+# Data files
+*.csv
+*.tsv
+*.json
+!requirements.txt
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
